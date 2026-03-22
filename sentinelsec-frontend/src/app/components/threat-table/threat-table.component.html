@@ -1,0 +1,33 @@
+<mat-accordion class="threat-accordion">
+  <mat-expansion-panel *ngFor="let t of threats" class="threat-panel">
+    <mat-expansion-panel-header class="threat-header">
+      <mat-panel-title class="ip-title">
+        <span class="icon">🌐</span> {{ t.ipAddress }}
+      </mat-panel-title>
+
+      <mat-panel-description class="risk-desc">
+        <span class="risk-badge" [ngClass]="t.riskLevel.toLowerCase()">
+          {{ t.riskLevel }}
+        </span>
+      </mat-panel-description>
+    </mat-expansion-panel-header>
+
+    <div class="panel-content">
+      <div class="timestamp-info">
+        <span class="icon">🕒</span> <strong>Detected:</strong> {{ t.timestamp }}
+      </div>
+
+      <h4 class="signals-title">🛡️ Detection Signals</h4>
+
+      <div class="signals-container">
+        <div *ngFor="let s of getSignalObjects(t.signals)" class="signal-box">
+          <div class="signal-header">
+            <span class="signal-type">{{ s.signalType }}</span>
+            <span class="severity-badge" [ngClass]="s.severity.toLowerCase()">{{ s.severity }}</span>
+          </div>
+          <p class="signal-desc">{{ s.description }}</p>
+        </div>
+      </div>
+    </div>
+  </mat-expansion-panel>
+</mat-accordion>

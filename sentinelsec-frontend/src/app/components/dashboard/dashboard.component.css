@@ -1,0 +1,134 @@
+.dashboard-container {
+  padding: 32px 48px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.header-titles h1 {
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+  margin: 0;
+  background: linear-gradient(90deg, #ffffff, var(--text-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin-top: 8px;
+  font-size: 1.1rem;
+}
+
+/* Primary Button Styling */
+.primary-btn {
+  background: var(--grad-total);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(47, 129, 247, 0.4);
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(47, 129, 247, 0.6);
+  background: linear-gradient(135deg, #4493f8 0%, #2f81f7 100%);
+}
+
+.primary-btn.loading-btn {
+  opacity: 0.7;
+  cursor: wait;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.metric-card {
+  display: flex;
+  align-items: center;
+  padding: 24px 32px;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.metric-card:hover {
+  transform: translateY(-8px);
+}
+
+.metric-icon {
+  font-size: 3rem;
+  margin-right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.1);
+  border-radius: 16px;
+  width: 70px;
+  height: 70px;
+}
+
+.metric-info h2 {
+  font-size: 3rem;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.metric-info p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Card Specifics */
+.total-card h2 {
+  color: var(--accent-primary);
+}
+
+.critical-card h2 {
+  color: var(--accent-critical);
+}
+
+.high-card h2 {
+  color: var(--accent-high);
+}
+
+/* Error Banner */
+.error-banner {
+  background: var(--grad-critical);
+  padding: 16px;
+  margin-bottom: 32px;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Table Section */
+.table-section {
+  padding: 32px;
+}
+
+.section-header h2 {
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+  color: var(--text-primary);
+}

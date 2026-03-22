@@ -1,0 +1,149 @@
+.threat-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+::ng-deep .threat-panel {
+  background: rgba(22, 27, 34, 0.6) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+::ng-deep .threat-panel:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3) !important;
+  transform: translateY(-2px);
+}
+
+.ip-title {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.risk-desc {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Badges */
+.risk-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.risk-badge.critical {
+  background: rgba(248, 81, 73, 0.15);
+  color: #ff7b72;
+  border: 1px solid rgba(248, 81, 73, 0.4);
+}
+
+.risk-badge.high {
+  background: rgba(255, 123, 114, 0.15);
+  color: #ff9e9a;
+  border: 1px solid rgba(255, 123, 114, 0.4);
+}
+
+.risk-badge.medium {
+  background: rgba(210, 168, 255, 0.15);
+  color: #d2a8ff;
+  border: 1px solid rgba(210, 168, 255, 0.4);
+}
+
+.risk-badge.low {
+  background: rgba(121, 192, 255, 0.15);
+  color: #79c0ff;
+  border: 1px solid rgba(121, 192, 255, 0.4);
+}
+
+/* Panel Content */
+.panel-content {
+  padding: 8px 16px 24px;
+}
+
+.timestamp-info {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.signals-title {
+  color: #c9d1d9;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.signals-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.signal-box {
+  background: rgba(13, 17, 23, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.2s ease;
+}
+
+.signal-box:hover {
+  background: rgba(13, 17, 23, 1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.signal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.signal-type {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.severity-badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.severity-badge.critical {
+  color: #ff7b72;
+  background: rgba(248, 81, 73, 0.1);
+}
+
+.severity-badge.high {
+  color: #ff9e9a;
+  background: rgba(255, 123, 114, 0.1);
+}
+
+.signal-desc {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}

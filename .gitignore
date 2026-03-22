@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+.angular/
+npm-debug.log
+
+# Java / Spring Boot
+target/
+*.jar
+*.war
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.class
+.settings/
+.project
+.classpath
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

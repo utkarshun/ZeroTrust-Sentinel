@@ -1,0 +1,61 @@
+<div class="dashboard-container">
+  <div class="dashboard-header">
+    <div class="header-titles">
+      <h1>Sentinel Dashboard</h1>
+      <p class="subtitle">Real-time threat monitoring and intelligence</p>
+    </div>
+    
+    <div style="display: flex; gap: 1rem;">
+      <button class="primary-btn glass" (click)="analyze()" [class.loading-btn]="loading">
+        <span *ngIf="!loading">Run Analysis</span>
+        <span *ngIf="loading">Analyzing...</span>
+      </button>
+      <button class="primary-btn glass" (click)="logout()" style="background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.3); color: #ef4444;">
+        Logout
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="errorMessage" class="error-banner glass">{{ errorMessage }}</div>
+
+  <div class="metrics-grid">
+    <div class="metric-card glass total-card">
+      <div class="metric-icon">🛡️</div>
+      <div class="metric-info">
+        <h2>{{ threats.length }}</h2>
+        <p>Total Threats</p>
+      </div>
+    </div>
+    
+    <div class="metric-card glass critical-card">
+      <div class="metric-icon">⚠️</div>
+      <div class="metric-info">
+        <h2>{{ getCount("CRITICAL") }}</h2>
+        <p>Critical</p>
+      </div>
+    </div>
+    
+    <div class="metric-card glass high-card">
+      <div class="metric-icon">🔥</div>
+      <div class="metric-info">
+        <h2>{{ getCount("HIGH") }}</h2>
+        <p>High</p>
+      </div>
+    </div>
+    
+    <div class="metric-card glass critical-card">
+      <div class="metric-icon">🚫</div>
+      <div class="metric-info">
+        <h2>{{ bannedIps.length }}</h2>
+        <p>Banned IPs</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-section glass">
+    <div class="section-header">
+      <h2>Recent Threats</h2>
+    </div>
+    <app-threat-table [threats]="threats"></app-threat-table>
+  </div>
+</div>
